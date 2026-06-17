@@ -9,7 +9,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Johnson | Software Engineer",
+  title: "Himash Ruwanga | Software Engineer",
   description:
     "Full Stack Software Engineer specializing in scalable distributed systems, modern web applications, and cloud infrastructure.",
   keywords: [
