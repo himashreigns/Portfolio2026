@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/User/AppData/Local/Temp/claude/d--projects-portfolio/0f9fc37f-93ad-45c3-a769-b1649dbff1f2/tasks/**)"
+    ]
+  }
+}
